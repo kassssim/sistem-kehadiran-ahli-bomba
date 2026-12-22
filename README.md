@@ -21,15 +21,15 @@ A PHP and MySQL web app for recording attendance at a school fire cadet unit's (
 
 ### Not logged in
 
-PASTE_NO_LOGIN_VIDEO_LINK_HERE
+- [Not logged in](video/no-login.mp4)
 
 ### Member (`AHLI BIASA`)
 
-PASTE_AHLI_BIASA_VIDEO_LINK_HERE
+- [Member (`AHLI BIASA`)](video/ahli-biasa.mp4)
 
 ### Admin
 
-PASTE_ADMIN_VIDEO_LINK_HERE
+- [Admin](video/admin.mp4)
 
 ## Requirements
 
